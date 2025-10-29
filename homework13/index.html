@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      margin: 0;
+    }
+    header .top {
+      display: flex;
+      justify-content: end;
+      padding-right: 30px;
+    }
+    header .bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-left: 30px;
+      padding-right: 30px;
+    }
+    header .left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    header .right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .right img {
+      width: 30px;
+      height: 30px;
+    }
+    .news {
+      display: grid;
+      grid-template-columns: 435px 435px 435px;
+      gap: 10px;
+      margin-left: 30px;
+    }
+    .news img {
+      width: 435px;
+    }
+    .news .box {
+      width: 43 0px;
+    }
+    .small_news {
+      display: grid;
+      grid-template-columns: 285px 285px 285px 435px;
+      gap: 10px;
+      margin-left: 30px;
+      margin-top: 30px;
+    }
+    .small_news img {
+      width: 285px;
+    }
+    .trend {
+      width: 435px;
+    }
+    .trend p {
+      margin: 0;
+      margin: 20px;
+      padding: 10px;
+      border-left: solid green 3px;
+      border-bottom: solid gray 1px;
+    }
+    .trend h2 {
+      margin: 0;
+    }
+    .h {
+      margin-left: 30px;
+    }
+    .indicator {
+      width: 210px;
+      border: solid gray 1px;
+    }
+    .indicator img {
+      width: 210px;
+    }
+    .indicator p {
+      padding-left: 10px;
+    }
+    .indicators {
+      display: grid;
+      grid-template-columns: 210px 210px 210px 210px 210px 210px;
+      margin-left: 30px;
+      gap: 10px;
+      margin-bottom: 70px;
+    }
+    .bimg {
+      background-image: url(https://asset.gallup.com/p/WWWV7CORP/09ecb9fd-67e8-4d6c-8175-12494f06f850.jpg);
+    }
+    .text {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+    .bimg button {
+      width: 150px;
+      background-color: green;
+      border: none;
+      padding: 5px;
+    }
+    .close img {
+      width: 250px;
+    }
+    .close .text {
+      width: 500px;
+    }
+    .close {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin-left: 30px;
+    }
+    .world {
+      display: flex;
+      flex-direction: column;
+    }
+    .box {
+      width: 320px;
+      border: solid gray 1px;
+    }
+    .box img {
+      width: 320px;
+    }
+    .box p {
+      padding-left: 10px;
+    }
+  </style>
+  <body>
+    <header>
+      <div class="top">
+        <h4>ABOUT US | CAREERS | CONTACT US | SUBSCRIBE</h4>
+      </div>
+      <div class="bottom">
+        <div class="left">
+          <h1>GALLUP</h1>
+          <p>Workplace Advisory</p>
+          <p>CliftonStrengths</p>
+          <p>Research & Polling</p>
+          <p>Courses & Events</p>
+          <p>News & Events</p>
+        </div>
+        <div class="right">
+          <p>Shop</p>
+          <p>Sign in</p>
+        </div>
+      </div>
+    </header>
+    <div class="news">
+      <div class="box">
+        <img
+          src="./Снимок экрана 2025-10-29 105255.png"
+          alt=""
+        />
+        <p style="color: green">WORKPLACE</p>
+        <h2>Anemic Employee Engagement Points to Leadership Challenges</h2>
+        <p>
+          Flattening engagement reflects a shift in how leaders must manage
+          performance.
+        </p>
+      </div>
+      <div class="box">
+        <img
+          src="./Снимок экрана 2025-10-29 105319.png"
+          alt=""
+        />
+        <p style="color: green">WORLD</p>
+        <h2>Tracking the World’s Emotional Health</h2>
+        <p>
+          Gallup’s new report on emotional health shows negative emotions remain
+          far above levels from a decade ago, with implications for global peace
+          and health.
+        </p>
+      </div>
+      <div class="box">
+        <img
+          src="./Снимок экрана 2025-10-29 105342.png"
+          alt=""
+        />
+        <p style="color: green">POLITICS</p>
+        <h2>Congress’ Job Rating Sinks to 15%; Trump’s Steady at 41%</h2>
+        <p>
+          Congress’ approval rating has sunk to 15%, mainly because of a sharp
+          decline among Republicans.
+        </p>
+      </div>
+    </div>
+    <div class="small_news">
+      <div class="box">
+        <img
+          src="./Снимок экрана 2025-10-29 105447.png"
+          alt=""
+        />
+        <p style="color: green">WORLD</p>
+        <h2>Russian Economic Outlook Dims After Post-Invasion High</h2>
+        <p>
+          Gallup data show that Russians feel more positive about their economy
+          than they did before the Ukraine invasion, but strain is beginning to
+          appear.
+        </p>
+      </div>
+      <div class="box">
+        <img
+          src="./Снимок экрана 2025-10-29 105456.png"
+          alt=""
+        />
+        <p style="color: green">POLITICS</p>
+        <h2>Trust in Media at New Low of 28%</h2>
+        <p>
+          in U.S. Americans’ trust in newspapers, television and radio to report
+          the news fully, accurately and fairly is at a new low of 28%.
+        </p>
+      </div>
+      <div class="box">
+        <img
+          src="./Снимок экрана 2025-10-29 105505.png"
+          alt=""
+        />
+        <p style="color: green">POLITICS</p>
+        <h2>Neither Party Dominates in Favorability or Trust</h2>
+        <p>
+          Americans rate the Republican and Democratic parties similarly, but
+          their reasons for liking or disliking each party vary greatly.
+        </p>
+      </div>
+
+      <div class="trend">
+        <h2>Trending Insights</h2>
+
+        <p>U.S. Holiday Shoppers Plan to Spend Briskly</p>
+
+        <p>Obesity Rate Declining in U.S.</p>
+
+        <p>Russians’ Approval of China Firms as Global Order Shifts</p>
+
+        <p>Americans See Need for Third Party, but Offer Soft Support</p>
+
+        <p>Americans Favor Spending Cuts Over More Taxes to Cut Deficit</p>
+      </div>
+    </div>
+    <div class="h">
+      <h1>Global Indicators</h1>
+      <p>
+        Measuring progress on what matters most to workplaces and societies at
+        large.
+      </p>
+    </div>
+    <div class="indicators">
+      <div class="indicator">
+        <img
+          src="./Снимок экрана 2025-10-29 105527.png"
+          alt=""
+        />
+        <p style="color: green">INDICATOR</p>
+        <p>Employee Engagement</p>
+      </div>
+      <div class="indicator">
+        <img
+          src="./Снимок экрана 2025-10-29 105535.png"
+          alt=""
+        />
+        <p style="color: green">INDICATOR</p>
+        <p>Economic Performance & Financial Security</p>
+      </div>
+      <div class="indicator">
+        <img
+          src="./Снимок экрана 2025-10-29 105542.png"
+          alt=""
+        />
+        <p style="color: green">INDICATOR</p>
+        <p>Hybrid Work</p>
+      </div>
+      <div class="indicator">
+        <img
+          src="./Снимок экрана 2025-10-29 105548.png"
+          alt=""
+        />
+        <p style="color: green">INDICATOR</p>
+        <p>Employee Retention & Attraction</p>
+      </div>
+      <div class="indicator">
+        <img
+          src="./Снимок экрана 2025-10-29 105604.png"
+          alt=""
+        />
+        <p style="color: green">INDICATOR</p>
+        <p>Life Evaluation Index</p>
+      </div>
+
+      <div class="indicator">
+        <img
+          src="./Снимок экрана 2025-10-29 105604.png"
+          alt=""
+        />
+        <p style="color: green">INDICATOR</p>
+        <p>Employee Wellbeing</p>
+      </div>
+    </div>
+    <div class="bimg">
+      <div class="text">
+        <p style="color: green">FEATURED REPORT</p>
+        <h1>State of the World’s Emotional Health 2025</h1>
+        <p>
+          Get insights on how daily emotions — from worry and stress to
+          enjoyment and respect — <br />
+          connect to peace, wellbeing and global stability in Gallup’s inaugural
+          global report.
+        </p>
+        <button>READ THE REPORT</button>
+      </div>
+    </div>
+    <div class="close">
+      <div class="text">
+        <h1>Emotions Closely Linked to Fragile Peace</h1>
+        <p>
+          The 2025 report finds that negative emotions remain elevated worldwide
+          and rise sharply in less peaceful societies, while positive emotions
+          have proven resilient.
+        </p>
+      </div>
+      <img
+        src="./Снимок экрана 2025-10-29 105615.png"
+        alt=""
+      />
+      <div class="world">
+        <p style="color: green">WORLD</p>
+        <p>Tracking the World’s Emotional Health</p>
+      </div>
+    </div>
+      </div>
+    </div>
+  </body>
+</html>
